@@ -1,0 +1,37 @@
+
+*{
+   font-family: 'Segoe UI', sans-serif;
+   margin: 0;
+   padding: 0;
+} 
+
+#cabecalho{
+     background-color: rgb(98, 167, 210);
+     display: flex;
+     justify-content:space-between ;
+     align-items: center ;
+}
+
+#cabecalho > img{
+     width: 40px; 
+     height: 40px;
+     display: flex;
+     gap: 10px;
+
+    }
+
+    #cabecalho > nav a{
+     color: rgb(57, 59, 75);
+     text-decoration: none;
+     font-size: 16px;
+}
+
+    #cabecalho > div{
+    width: 40px ;
+    flex-direction:  ;
+    column: ;
+    display: flex;
+}
+
+
+
